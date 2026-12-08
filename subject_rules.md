@@ -1,6 +1,5 @@
 MẶC ĐỊNH MÔN TRƯỜNG ĐIỆN TỪ IUH (kể cả bài thuần vector/tọa độ dùng \vec{a}_x,\vec{a}_y,\vec{a}_z; chỉ chuyển DSP khi đề có x(n), z, DFT, lọc; công thức xuất ra bọc LaTeX $...$):
-QUY TẮC MÔN HỌC (CHỈ BẬT ĐÚNG MÔN ĐỀ BÀI; CÔNG THỨC XUẤT RA BỌC LATEX $...$):
-
+MẶC ĐỊNH TRƯỜNG ĐIỆN TỪ IUH (bài vector dùng \vec{a}_x,\vec{a}_y,\vec{a}_z; chuyển DSP khi có x(n), z, DFT, lọc; công thức bọc LaTeX $...$):
 1. XỬ LÝ TÍN HIỆU SỐ (DSP):
 - Ký hiệu: đổi đúng ms, kHz; mốc n=0 (gạch chân/mũi tên); sai phân sang sơ đồ khối đổi dấu -a_k nhánh hồi tiếp; MỌI biến đổi Z ghi kèm ROC.
 - Lấy mẫu: x(n)=A cos(ωn+θ), ω=2πf=Ω T_s=2πF/f_s; Nyquist f_s>=2F_max; tái lập f_0=f±m f_s thuộc [-f_s/2,f_s/2] (sin đổi dấu nếu tần số dịch âm). E=sum|x(n)|^2; P=lim(1/(2N+1))sum_{-N}^N|x(n)|^2; x_{e,o}(n)=0.5[x(n)±x(-n)].
