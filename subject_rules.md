@@ -1,3 +1,4 @@
+MẶC ĐỊNH MÔN TRƯỜNG ĐIỆN TỪ IUH (kể cả bài thuần vector/tọa độ dùng \vec{a}_x,\vec{a}_y,\vec{a}_z; chỉ chuyển DSP khi đề có x(n), z, DFT, lọc; công thức xuất ra bọc LaTeX $...$):
 QUY TẮC MÔN HỌC (CHỈ BẬT ĐÚNG MÔN ĐỀ BÀI; CÔNG THỨC XUẤT RA BỌC LATEX $...$):
 
 1. XỬ LÝ TÍN HIỆU SỐ (DSP):
